@@ -1,0 +1,27 @@
+{
+  "id": "custom-partition",
+  "name": "Custom 3-Node Partition & Recovery",
+  "protocol": "raft",
+  "description": "Minimal custom JSON scenario demonstrating leader isolation and safe recovery in a 3-node Raft cluster.",
+  "nodes": ["a", "b", "c"],
+  "defaultTicks": 160,
+  "network": {
+    "latencyMin": 2,
+    "latencyMax": 4,
+    "dropRate": 0.0,
+    "dupRate": 0.0,
+    "reorderChance": 0.0
+  },
+  "config": {
+    "electionTimeoutMin": 14,
+    "electionTimeoutMax": 24,
+    "heartbeatInterval": 5
+  },
+  "chaos": [
+    { "tick": 35, "type": "client_write", "command": "SET env=staging" },
+    { "tick": 55, "type": "partition", "groups": [["a"], ["b", "c"]] },
+    { "tick": 80, "type": "client_write", "command": "SET env=prod" },
+    { "tick": 110, "type": "heal_all" },
+    { "tick": 135, "type": "client_write", "command": "SET verified=true" }
+  ]
+}

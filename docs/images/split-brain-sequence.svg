@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="960" height="500" rx="14" fill="url(#bg)"/>
+  <text x="32" y="34" fill="#f8fafc" font-size="17" font-weight="700" font-family="system-ui, -apple-system, sans-serif">Faultline · Split-Brain Network Partition</text>
+  <text x="928" y="34" text-anchor="end" fill="#10b981" font-size="12" font-weight="600" font-family="ui-monospace, monospace">✔ INVARIANTS PASS · seed=42 · t=240</text>
+  
+  
+      <line x1="120" y1="98" x2="120" y2="420" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <rect x="82" y="58" width="76" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="120" y="78" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" font-family="ui-monospace, monospace">n1 · T9</text>
+      <text x="120" y="440" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="ui-monospace, monospace">commit=1</text>
+    
+      <line x1="305" y1="98" x2="305" y2="420" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <rect x="267" y="58" width="76" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="305" y="78" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" font-family="ui-monospace, monospace">n2 · T10</text>
+      <text x="305" y="440" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="ui-monospace, monospace">commit=2</text>
+    
+      <line x1="490" y1="98" x2="490" y2="420" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <rect x="452" y="58" width="76" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="490" y="78" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" font-family="ui-monospace, monospace">n3 · T10</text>
+      <text x="490" y="440" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="ui-monospace, monospace">commit=5</text>
+    
+      <line x1="675" y1="98" x2="675" y2="420" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <rect x="637" y="58" width="76" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="675" y="78" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" font-family="ui-monospace, monospace">n4 · T9</text>
+      <text x="675" y="440" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="ui-monospace, monospace">commit=5</text>
+    
+      <line x1="860" y1="98" x2="860" y2="420" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <rect x="822" y="58" width="76" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="860" y="78" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" font-family="ui-monospace, monospace">n5 · T10</text>
+      <text x="860" y="440" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="ui-monospace, monospace">commit=5</text>
+    
+  <line x1="860" y1="314.0083333333333" x2="490" y2="316.69166666666666" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="490" cy="316.69166666666666" r="3.5" fill="#ef4444"/>
+  <line x1="860" y1="314.0083333333333" x2="582.5" y2="316.69166666666666" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="582.5" cy="316.69166666666666" r="3.5" fill="#ef4444"/>
+  <line x1="860" y1="314.0083333333333" x2="767.5" y2="316.69166666666666" stroke="#fb7185" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="767.5" cy="316.69166666666666" r="3.5" fill="#fb7185"/>
+  <line x1="120" y1="316.69166666666666" x2="305" y2="322.05833333333334" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="316.69166666666666" x2="305" y2="319.375" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="305" cy="319.375" r="3.5" fill="#ef4444"/>
+  <line x1="120" y1="316.69166666666666" x2="397.5" y2="319.375" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="397.5" cy="319.375" r="3.5" fill="#ef4444"/>
+  <line x1="120" y1="316.69166666666666" x2="490" y2="319.375" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="490" cy="319.375" r="3.5" fill="#ef4444"/>
+  <line x1="305" y1="320.7166666666667" x2="120" y2="327.425" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="320.7166666666667" x2="397.5" y2="323.40000000000003" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="397.5" cy="323.40000000000003" r="3.5" fill="#ef4444"/>
+  <line x1="305" y1="320.7166666666667" x2="490" y2="323.40000000000003" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="490" cy="323.40000000000003" r="3.5" fill="#ef4444"/>
+  <line x1="305" y1="320.7166666666667" x2="582.5" y2="323.40000000000003" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="582.5" cy="323.40000000000003" r="3.5" fill="#ef4444"/>
+  <line x1="305" y1="322.05833333333334" x2="120" y2="327.425" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="322.05833333333334" x2="490" y2="324.7416666666667" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="490" cy="324.7416666666667" r="3.5" fill="#ef4444"/>
+  <line x1="860" y1="322.05833333333334" x2="582.5" y2="324.7416666666667" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="582.5" cy="324.7416666666667" r="3.5" fill="#ef4444"/>
+  <line x1="120" y1="327.425" x2="305" y2="342.18333333333334" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="330.10833333333335" x2="120" y2="334.1333333333333" stroke="#10b981" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="330.10833333333335" x2="305" y2="335.475" stroke="#10b981" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="334.1333333333333" x2="860" y2="336.81666666666666" stroke="#34d399" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="335.475" x2="860" y2="338.1583333333333" stroke="#34d399" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="340.8416666666667" x2="305" y2="344.8666666666667" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="340.8416666666667" x2="490" y2="344.8666666666667" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="340.8416666666667" x2="675" y2="346.20833333333337" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="340.8416666666667" x2="860" y2="343.525" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="343.525" x2="120" y2="350.23333333333335" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="344.8666666666667" x2="212.5" y2="347.55" stroke="#fb7185" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="212.5" cy="347.55" r="3.5" fill="#fb7185"/>
+  <line x1="490" y1="344.8666666666667" x2="120" y2="348.89166666666665" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="675" y1="346.20833333333337" x2="120" y2="350.23333333333335" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="367.675" x2="305" y2="371.7" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="367.675" x2="490" y2="370.35833333333335" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="367.675" x2="675" y2="373.04166666666663" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="367.675" x2="860" y2="373.04166666666663" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="490" y1="370.35833333333335" x2="120" y2="373.04166666666663" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="370.35833333333335" x2="120" y2="375.725" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="370.35833333333335" x2="305" y2="375.725" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="370.35833333333335" x2="490" y2="373.04166666666663" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="370.35833333333335" x2="675" y2="381.09166666666664" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="371.7" x2="120" y2="383.775" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="675" y1="373.04166666666663" x2="120" y2="375.725" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="373.04166666666663" x2="120" y2="375.725" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="490" y1="373.04166666666663" x2="860" y2="378.40833333333336" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="375.725" x2="860" y2="379.75" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="375.725" x2="860" y2="378.40833333333336" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="675" y1="381.09166666666664" x2="860" y2="387.8" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="393.16666666666663" x2="860" y2="398.53333333333336" stroke="#34d399" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="393.16666666666663" x2="120" y2="398.53333333333336" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="393.16666666666663" x2="490" y2="399.875" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="393.16666666666663" x2="675" y2="397.19166666666666" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="393.16666666666663" x2="860" y2="395.85" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="394.5083333333333" x2="860" y2="399.875" stroke="#34d399" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="395.85" x2="305" y2="398.53333333333336" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="675" y1="397.19166666666666" x2="305" y2="402.55833333333334" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="120" y1="398.53333333333336" x2="305" y2="403.9" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="490" y1="399.875" x2="305" y2="405.2416666666667" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="414.6333333333333" x2="212.5" y2="417.31666666666666" stroke="#fb7185" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="212.5" cy="417.31666666666666" r="3.5" fill="#fb7185"/>
+  <line x1="305" y1="414.6333333333333" x2="490" y2="418.65833333333336" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="305" y1="414.6333333333333" x2="490" y2="417.31666666666666" stroke="#fb7185" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <circle cx="490" cy="417.31666666666666" r="3.5" fill="#fb7185"/>
+  <line x1="305" y1="414.6333333333333" x2="860" y2="420" stroke="#f59e0b" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="490" y1="418.65833333333336" x2="305" y2="420" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <line x1="860" y1="420" x2="305" y2="420" stroke="#38bdf8" stroke-width="1.5" opacity="0.88" marker-end="url(#arrow)"/>
+  <g transform="translate(32, 468)" font-size="11" font-family="ui-monospace, monospace" fill="#94a3b8">
+    <circle cx="6" cy="-4" r="4" fill="#f59e0b"/><text x="16" y="0">RequestVote</text>
+    <circle cx="122" cy="-4" r="4" fill="#38bdf8"/><text x="132" y="0">VoteResponse</text>
+    <circle cx="244" cy="-4" r="4" fill="#10b981"/><text x="254" y="0">AppendEntries</text>
+    <circle cx="372" cy="-4" r="4" fill="#ef4444"/><text x="382" y="0">Blocked / Dropped</text>
+    <text x="896" y="0" text-anchor="end" fill="#64748b">Committed: 5/6 · Sent: 239</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  verify:
+    name: Test & Verify (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: ['20', '22']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Run unit & integration tests
+        run: npm test
+
+      - name: Run deterministic demo scenarios
+        run: |
+          node bin/faultline.js run split-brain --seed 42 --ticks 240 --format markdown
+          node bin/faultline.js run quorum-ring --seed 42 --ticks 220 --format markdown
+          node bin/faultline.js run retry-storm --seed 42 --ticks 220 --format markdown
+
+      - name: Run property-based chaos fuzzer
+        run: node bin/faultline.js fuzz chaos-storm --runs 40 --ticks 220
+
+      - name: Verify SVG diagram generation
+        run: npm run diagrams

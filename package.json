@@ -1,0 +1,32 @@
+{
+  "name": "faultline",
+  "version": "1.0.0",
+  "description": "Deterministic distributed systems chaos simulator, protocol verifier, and interactive failure-mode studio.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "faultline": "./bin/faultline.js"
+  },
+  "scripts": {
+    "start": "node ./bin/faultline.js serve",
+    "test": "node --test test/*.test.js",
+    "cli": "node ./bin/faultline.js",
+    "demo": "node ./bin/faultline.js run split-brain --seed 42 --ticks 260",
+    "fuzz": "node ./bin/faultline.js fuzz chaos-storm --runs 40 --ticks 220",
+    "diagrams": "node ./bin/faultline.js diagram split-brain --out docs/images/split-brain-sequence.svg && node ./bin/faultline.js diagram quorum-ring --out docs/images/quorum-ring-topology.svg && node ./bin/faultline.js diagram retry-storm --out docs/images/retry-storm-metrics.svg"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "distributed-systems",
+    "raft",
+    "chaos-engineering",
+    "simulator",
+    "consistent-hashing",
+    "circuit-breaker",
+    "consensus",
+    "verification",
+    "visualization"
+  ]
+}
